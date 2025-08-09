@@ -1,0 +1,63 @@
+{
+  "receipt": "Oz-Ware Purchase Invoice",
+  "date": "2012-08-06",
+  "customer": {
+    "first_name": "Dorothy",
+    "family_name": "Gale",
+    "given_name": "Dorothy",
+    "address": {
+      "lines": "458 Walkman Dr.\nSuite #292",
+      "city": "Royal Oak",
+      "state": "MI",
+      "postal": "48046"
+    }
+  },
+  "items": [
+    {
+      "part_no": "A4786",
+      "descrip": "Water Bucket (Filled)",
+      "price": 1.47,
+      "quantity": 4
+    },
+    {
+      "part_no": "E1628",
+      "descrip": "High Heeled \"Ruby\" Slippers",
+      "size": 8,
+      "price": 133.7,
+      "quantity": 1
+    }
+  ],
+  "bill_to": {
+    "first_name": "Dorothy",
+    "family_name": "Gale",
+    "given_name": "Dorothy",
+    "address": {
+      "lines": "458 Walkman Dr.\nSuite #292",
+      "city": "Royal Oak", 
+      "state": "MI",
+      "postal": "48046"
+    }
+  },
+  "ship_to": {
+    "first_name": "Dorothy",
+    "family_name": "Gale",
+    "given_name": "Dorothy",
+    "address": {
+      "lines": "458 Walkman Dr.\nSuite #292",
+      "city": "Royal Oak",
+      "state": "MI", 
+      "postal": "48046"
+    }
+  },
+  "payment_method": "Credit Card",
+  "credit_card": {
+    "number": 4111111111111111,
+    "exp_date": "2015-01-01"
+  },
+  "shipped": true,
+  "paid": false,
+  "notes": null,
+  "tax": 8.25,
+  "total": 251.42,
+  "comments": "Late afternoon is best. Backup contact is Nancy Billsmer @ 338-4338."
+}
